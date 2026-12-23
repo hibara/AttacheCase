@@ -1,6 +1,15 @@
 ﻿AttacheCase
 ===================================
 
+> [!IMPORTANT]
+> **Looking for the latest version?**
+> AttacheCase 5 is now available for Windows and macOS.
+> 👉 [Download the latest release from the official website](https://hibara.jp/en/software/attachecase/)
+>
+> **最新版をお探しですか？**
+> アタッシェケース5（Windows / macOS）を公開しています。
+> 👉 [公式サイトから最新版をダウンロード](https://hibara.jp/software/attachecase/)
+
 'AttacheCase' is file / folder encryption software for Windows.
 
 「アタッシェケース」は、Windows98/NT/2000/XP/Vista/7/8で動作する暗号化
